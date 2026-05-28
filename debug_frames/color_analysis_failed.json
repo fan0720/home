@@ -1,0 +1,12 @@
+{
+  "reason": "no_valid_roi_pixels",
+  "message": "没有采集到有效 ROI 像素。请优先查看 visibility_report.json 和带投影框的 frame_XXX_rgb.png。",
+  "current_default_config": {
+    "target_hue_range": [
+      0,
+      180
+    ],
+    "target_sat_min": 100,
+    "target_val_min": 50
+  }
+}

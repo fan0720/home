@@ -1,0 +1,14 @@
+{
+  "depth_min": 0.1,
+  "depth_max": 10.0,
+  "voxel_size": 0.02,
+  "segmentation_method": "color",
+  "target_hue_range": [
+    0,
+    40
+  ],
+  "target_sat_min": 0,
+  "target_val_min": 60,
+  "icp_max_iterations": 50,
+  "cov_scale_factor": 1.5
+}
